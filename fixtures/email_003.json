@@ -1,0 +1,5 @@
+{
+  "action": "create_task",
+  "reason": "This is a catering enquiry from a business with 30 staff looking for a recurring contract — it needs a personalised follow-up from the team, not an automated reply.",
+  "output": "TASK — Catering enquiry, high priority\n\nContact: Anna Weber, Office Manager\nCompany: Startup Berlin GmbH\nEmail: anna.weber@startup-berlin.de\n\nRequirement:\n  • Monthly team lunches for ~30 people\n  • Looking for a regular catering partner in the Neukölln/Kreuzberg area\n  • Requested a short call or in-person meeting this week\n\nNext steps:\n  1. Reply to Anna within 24 hours to arrange a meeting\n  2. Prepare a catering proposal (30 guests qualifies — minimum is 20, lead time 7 days)\n  3. Send menu options and pricing to catering@bosporus-grill.de for review before the meeting\n\nNote: Recurring monthly contract — high value opportunity."
+}

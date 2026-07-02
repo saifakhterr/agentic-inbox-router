@@ -1,0 +1,78 @@
+{
+  "company": {
+    "name": "Bosporus Grill",
+    "type": "Turkish restaurant",
+    "address": "Kottbusser Damm 24, 10967 Berlin-Neukölln",
+    "phone": "+49 30 612 4451",
+    "email": "info@bosporus-grill.de",
+    "website": "www.bosporus-grill.de"
+  },
+
+  "opening_hours": {
+    "monday":    "11:00 – 22:00",
+    "tuesday":   "11:00 – 22:00",
+    "wednesday": "11:00 – 22:00",
+    "thursday":  "11:00 – 23:00",
+    "friday":    "11:00 – 23:00",
+    "saturday":  "12:00 – 23:00",
+    "sunday":    "12:00 – 21:00",
+    "note": "Kitchen closes 30 minutes before closing time. Closed on public holidays."
+  },
+
+  "refund_policy": {
+    "summary": "We replace or refund orders that arrive incorrect or significantly late.",
+    "incorrect_order": "Contact us within 2 hours of delivery. We will resend the correct item or issue a full refund to the original payment method within 3–5 business days.",
+    "late_delivery": "Orders more than 30 minutes past the estimated delivery time qualify for a 50% refund or a free item on the next order.",
+    "change_of_mind": "We cannot accept returns or issue refunds for orders already prepared.",
+    "contact_for_refunds": "refunds@bosporus-grill.de or call +49 30 612 4451"
+  },
+
+  "delivery": {
+    "areas": [
+      "Neukölln",
+      "Kreuzberg",
+      "Tempelhof",
+      "Schöneberg",
+      "Friedrichshain"
+    ],
+    "minimum_order_eur": 15.00,
+    "delivery_fee_eur": 2.50,
+    "free_delivery_above_eur": 35.00,
+    "estimated_time_minutes": "30–45",
+    "platforms": ["Lieferando", "Uber Eats", "own website"],
+    "note": "Delivery available during opening hours only. No delivery on public holidays."
+  },
+
+  "menu": {
+    "starters": [
+      { "name": "Hummus", "price_eur": 5.50, "description": "Chickpea dip with olive oil and paprika" },
+      { "name": "Ezme", "price_eur": 5.00, "description": "Spicy tomato and pepper salad" },
+      { "name": "Sigara Böreği (4 pcs)", "price_eur": 6.50, "description": "Crispy filo pastry filled with feta and herbs" }
+    ],
+    "mains": [
+      { "name": "Adana Kebab", "price_eur": 13.90, "description": "Spiced minced lamb on skewer, served with rice and salad" },
+      { "name": "Iskender Kebab", "price_eur": 14.50, "description": "Sliced döner over flatbread with tomato sauce and yoghurt" },
+      { "name": "Grilled Sea Bass", "price_eur": 16.90, "description": "Whole sea bass with lemon, herbs, and seasonal vegetables" },
+      { "name": "Lahmacun (2 pcs)", "price_eur": 8.90, "description": "Thin flatbread with spiced minced meat and fresh herbs" },
+      { "name": "Vegetarian Mezze Plate", "price_eur": 11.50, "description": "Selection of four vegetarian dips and salads with flatbread" }
+    ],
+    "desserts": [
+      { "name": "Baklava (3 pcs)", "price_eur": 5.50, "description": "Pistachio baklava with honey syrup" },
+      { "name": "Künefe", "price_eur": 7.00, "description": "Warm shredded pastry with melted cheese and syrup" }
+    ],
+    "drinks": [
+      { "name": "Ayran", "price_eur": 2.50 },
+      { "name": "Turkish Tea", "price_eur": 2.00 },
+      { "name": "Soft drinks", "price_eur": 2.50 },
+      { "name": "Sparkling / Still Water 0.5L", "price_eur": 2.00 }
+    ]
+  },
+
+  "catering": {
+    "available": true,
+    "minimum_guests": 20,
+    "lead_time_days": 7,
+    "contact": "catering@bosporus-grill.de",
+    "note": "Custom menus available. Pricing on request."
+  }
+}

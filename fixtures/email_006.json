@@ -1,0 +1,5 @@
+{
+  "action": "escalate",
+  "reason": "This is a promotional spam email with a suspicious external link — it should be flagged and deleted without any reply.",
+  "output": "SPAM — No action required\n\nSender: noreply@promo-deals-winner.biz\nSubject: Prize voucher scam\n\nThis is unsolicited promotional spam. The email contains a suspicious link to an external domain (promo-deals-winner.biz) and uses high-pressure language typical of phishing attempts.\n\nRecommended action:\n  • Do not click any links\n  • Mark as spam and delete\n  • Consider blocking the domain promo-deals-winner.biz"
+}

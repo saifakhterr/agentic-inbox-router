@@ -1,0 +1,43 @@
+[
+  {
+    "id": "email_001",
+    "from": "maria.hoffmann@gmail.com",
+    "subject": "Opening hours this Sunday?",
+    "body": "Hi, quick question — are you open this Sunday and if so until what time? We're planning to bring a group of about 6 people for dinner. Thanks!"
+  },
+
+  {
+    "id": "email_002",
+    "from": "thomas.klein@web.de",
+    "subject": "Wrong order delivered — very unhappy",
+    "body": "I ordered the Adana Kebab last night (order #4821) and received the Iskender instead. On top of that it arrived cold and 40 minutes late. This is not the first time this has happened. I want a full refund. Please sort this out."
+  },
+
+  {
+    "id": "email_003",
+    "from": "anna.weber@startup-berlin.de",
+    "subject": "Partnership meeting — catering for our office events",
+    "body": "Hello, I'm the office manager at Startup Berlin GmbH. We host monthly team lunches for around 30 people and are looking for a reliable catering partner in the Neukölln/Kreuzberg area. Would you be open to a short call or meeting this week to discuss options and pricing? Happy to come to you."
+  },
+
+  {
+    "id": "email_004",
+    "from": "vertrieb@frischemarkt-grosshandel.de",
+    "subject": "Quote: fresh produce supply — weekly delivery",
+    "body": "Sehr geehrte Damen und Herren, wir sind ein Berliner Lebensmittelgroßhändler und beliefern über 80 Gastronomiebetriebe in der Region. Anbei unsere aktuelle Preisliste für Gemüse, Kräuter und Fleischprodukte. Bei Interesse an einer wöchentlichen Lieferung stehen wir gerne für ein Gespräch zur Verfügung. Mit freundlichen Grüßen, Frische Markt Großhandel GmbH"
+  },
+
+  {
+    "id": "email_005",
+    "from": "s.yilmaz@hotmail.com",
+    "subject": "Question",
+    "body": "Hello. I wanted to ask about something. Can you help me? Thanks"
+  },
+
+  {
+    "id": "email_006",
+    "from": "noreply@promo-deals-winner.biz",
+    "subject": "🎉 YOU HAVE BEEN SELECTED — Claim your €500 restaurant voucher NOW",
+    "body": "Congratulations! Your email has been selected from millions of entries to receive a FREE €500 dining voucher. Click here to claim: http://promo-deals-winner.biz/claim?id=99182. Offer expires in 24 hours. No purchase necessary. Unsubscribe at any time."
+  }
+]

@@ -1,0 +1,5 @@
+{
+  "action": "request_info",
+  "reason": "The email contains no specific question or request — it is impossible to take any action without knowing what the sender actually needs.",
+  "output": "Hi,\n\nThanks for reaching out to Bosporus Grill!\n\nWe'd love to help — could you tell us a little more about what you need? For example:\n\n  • Are you asking about our opening hours or menu?\n  • Do you have a question about a delivery or an order you placed?\n  • Are you interested in catering for an event or group?\n\nFeel free to reply here or give us a call on +49 30 612 4451 and we'll be happy to assist.\n\nBosporus Grill Team"
+}

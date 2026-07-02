@@ -1,0 +1,5 @@
+{
+  "action": "create_task",
+  "reason": "This is an inbound supplier quote for weekly produce delivery that needs review by the purchasing team before any response is sent.",
+  "output": "TASK — Incoming supplier quote\n\nSender: Frische Markt Großhandel GmbH\nEmail: vertrieb@frischemarkt-grosshandel.de\n\nOffer summary:\n  • Weekly delivery of fresh vegetables, herbs, and meat products\n  • Supplier claims 80+ restaurant clients in Berlin\n  • Price list attached to original email\n\nNext steps:\n  1. Forward original email (with price list attachment) to the head chef and purchasing manager\n  2. Compare prices against current suppliers\n  3. If interested, reply to arrange a call — contact is vertrieb@frischemarkt-grosshandel.de\n\nNote: Email was written in German — reply in German if following up."
+}

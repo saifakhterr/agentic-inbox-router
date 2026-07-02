@@ -1,0 +1,5 @@
+{
+  "action": "escalate",
+  "reason": "The customer is demanding a full refund for a wrong order that arrived cold and 40 minutes late — this requires a manager to respond personally.",
+  "output": "ESCALATION — Order complaint requiring manager follow-up\n\nCustomer: thomas.klein@web.de\nOrder: #4821\n\nIssues reported:\n  • Wrong item delivered: received Iskender Kebab, ordered Adana Kebab\n  • Food arrived cold\n  • Delivery was 40 minutes late (qualifies for 50% refund under policy)\n  • Customer states this is a repeat occurrence\n\nCustomer is requesting a full refund.\n\nRecommended action: Apologise directly, issue full refund to original payment method (refund policy covers both wrong order and late delivery), and review delivery logs for order #4821."
+}
